@@ -1,0 +1,838 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ae6bbc263dffee45a6068e3f02a825b, type: 3}
+  m_Name: SettingsCollection
+  m_EditorClassIdentifier: 
+  identifier: 
+  settings:
+  - applyImmediately: 1
+    identifier: e0949b8b-60aa-4d80-bc1a-d90dd550e2d1
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665916
+    inputElementProviderSettings:
+      rid: 6750080311164665917
+  - applyImmediately: 1
+    identifier: 45da2f58-87a5-49f6-be5f-21b729a96427
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665918
+    inputElementProviderSettings:
+      rid: 6750080311164665919
+  - applyImmediately: 1
+    identifier: 7fce0e1c-4d32-4976-9cc0-002a0258bb29
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665920
+    inputElementProviderSettings:
+      rid: 6750080311164665921
+  - applyImmediately: 1
+    identifier: c990dea9-5664-40f1-837b-706ef3a35f62
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665922
+    inputElementProviderSettings:
+      rid: 6750080311164665923
+  - applyImmediately: 1
+    identifier: 66fe4307-0ea5-40ec-905b-bd770fbbc617
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665924
+    inputElementProviderSettings:
+      rid: 6750080311164665925
+  - applyImmediately: 1
+    identifier: d43d0a80-cd4f-46de-93c9-df84c1f3715f
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665926
+    inputElementProviderSettings:
+      rid: 6750080311164665927
+  - applyImmediately: 1
+    identifier: 151c46a8-b7e9-425c-b29e-555124911a54
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665928
+    inputElementProviderSettings:
+      rid: 6750080311164665929
+  - applyImmediately: 1
+    identifier: a06fae03-f2af-4e4a-b78c-8a60e0bb86b0
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665930
+    inputElementProviderSettings:
+      rid: 6750080311164665931
+  - applyImmediately: 1
+    identifier: 8ea8fb05-ce59-4ae9-831b-5e2eb2623434
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665932
+    inputElementProviderSettings:
+      rid: 6750080311164665933
+  - applyImmediately: 1
+    identifier: 74bf5f76-47a8-4c15-b30c-31db3912aa22
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665934
+    inputElementProviderSettings:
+      rid: 6750080311164665935
+  - applyImmediately: 1
+    identifier: 0ec2d0ee-da41-45e3-a466-f7550d95f55a
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665936
+    inputElementProviderSettings:
+      rid: 6750080311164665937
+  - applyImmediately: 1
+    identifier: a1f64fd8-aaac-4749-98d9-5ab6c9ab7f6c
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665938
+    inputElementProviderSettings:
+      rid: 6750080311164665939
+  - applyImmediately: 1
+    identifier: 53daf3ab-ffe2-4f88-99ce-6cd8f8b78cab
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665940
+    inputElementProviderSettings:
+      rid: 6750080311164665941
+  - applyImmediately: 1
+    identifier: 37d5e54f-2555-46c2-a4a2-e2c2aa097343
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665942
+    inputElementProviderSettings:
+      rid: 6750080311164665943
+  - applyImmediately: 1
+    identifier: ea4ce01a-4775-4d5d-8c2d-50845c6c662e
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665944
+    inputElementProviderSettings:
+      rid: 6750080311164665945
+  - applyImmediately: 1
+    identifier: bb40c530-5724-4fb7-a732-d705c54a749f
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665946
+    inputElementProviderSettings:
+      rid: 6750080311164665947
+  - applyImmediately: 1
+    identifier: 7f58e307-84f0-49ef-b12b-3792d4294b44
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665948
+    inputElementProviderSettings:
+      rid: 6750080311164665949
+  - applyImmediately: 1
+    identifier: a5241f1d-0b4e-4bd8-8517-0b46b5c89830
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665950
+    inputElementProviderSettings:
+      rid: 6750080311164665951
+  - applyImmediately: 1
+    identifier: 28376e02-adfb-4bc3-bc4e-3155d14950e5
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665952
+    inputElementProviderSettings:
+      rid: 6750080311164665953
+  - applyImmediately: 1
+    identifier: f07f23d2-0f19-47ab-b9e5-eaafd3f3b2d2
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665954
+    inputElementProviderSettings:
+      rid: 6750080311164665955
+  - applyImmediately: 1
+    identifier: aca7a294-1116-417b-9747-b27ef9a9af86
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665956
+    inputElementProviderSettings:
+      rid: 6750080311164665957
+  - applyImmediately: 1
+    identifier: 67e397ce-f5ab-422a-83fe-b25aa947913a
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665958
+    inputElementProviderSettings:
+      rid: 6750080311164665959
+  - applyImmediately: 1
+    identifier: fcf5f050-8f5d-4119-ac2b-41fb77ca3199
+    expanded: 0
+    overrideIdentifierWhenCopied: 1
+    setting:
+      rid: 6750080311164665960
+    inputElementProviderSettings:
+      rid: 6750080311164665961
+  settingsSaver: {fileID: 11400000, guid: 6e75e44d1d994dc4193c73ab88a7c1b5, type: 2}
+  inputTemplatesUIToolkit: {fileID: 0}
+  inputTemplatesUGUI: {fileID: 11400000, guid: 5e8fe1fee88872042bd9bb85e3b3b0e4, type: 2}
+  audioMixer: {fileID: 0}
+  localizationProvider: {fileID: 0}
+  uguiLayoutPrefab: {fileID: 1769772064801897341, guid: 4bf195795eac587498714d6c5d3630a5, type: 3}
+  styleProfile: {fileID: 11400000, guid: 92108a9559d54834ca8b332c56e012f0, type: 2}
+  providerCollectionOverride: {fileID: 0}
+  addEditModeStyleProfileListening: 1
+  addApplyStyleProfileScript: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 6750080311164665916
+      type: {class: Setting_Empty, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665917
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: Beautify (Builtin)
+        parentIdentifier: menu-title
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665962
+        inputElementProvider_UGUI:
+          rid: 6750080311164665963
+    - rid: 6750080311164665918
+      type: {class: Setting_Beautify_Quality, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: BestQuality
+          value: Best Quality
+        - key: BestPerformance
+          value: Best Performance
+        - key: Basic
+          value: Basic
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665919
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665964
+        inputElementProvider_UGUI:
+          rid: 6750080311164665965
+    - rid: 6750080311164665920
+      type: {class: Setting_Beautify_Sharpen, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: MIN_RANGE
+          value: 0
+        - key: MAX_RANGE
+          value: 15
+        - key: STEP_SIZE
+          value: 0.01
+        defaultValue: 6
+        cacheReference: 1
+    - rid: 6750080311164665921
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665966
+        inputElementProvider_UGUI:
+          rid: 6750080311164665967
+    - rid: 6750080311164665922
+      type: {class: Setting_Beautify_Dither, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: MIN_RANGE
+          value: 0
+        - key: MAX_RANGE
+          value: 0.2
+        - key: STEP_SIZE
+          value: 0.001
+        defaultValue: 0.02
+        cacheReference: 1
+    - rid: 6750080311164665923
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665968
+        inputElementProvider_UGUI:
+          rid: 6750080311164665969
+    - rid: 6750080311164665924
+      type: {class: Setting_Beautify_Tonemapping, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: Linear
+          value: Linear
+        - key: ACES
+          value: ACES
+        - key: AGX
+          value: AGX
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665925
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665970
+        inputElementProvider_UGUI:
+          rid: 6750080311164665971
+    - rid: 6750080311164665926
+      type: {class: Setting_Beautify_Vibrance, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: MIN_RANGE
+          value: -2
+        - key: MAX_RANGE
+          value: 3
+        - key: STEP_SIZE
+          value: 0.01
+        defaultValue: 1
+        cacheReference: 1
+    - rid: 6750080311164665927
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665972
+        inputElementProvider_UGUI:
+          rid: 6750080311164665973
+    - rid: 6750080311164665928
+      type: {class: Setting_Beautify_Daltonize, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: MIN_RANGE
+          value: 0
+        - key: MAX_RANGE
+          value: 2
+        - key: STEP_SIZE
+          value: 0.001
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665929
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665974
+        inputElementProvider_UGUI:
+          rid: 6750080311164665975
+    - rid: 6750080311164665930
+      type: {class: Setting_Beautify_Contrast, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: MIN_RANGE
+          value: 0.5
+        - key: MAX_RANGE
+          value: 1.5
+        - key: STEP_SIZE
+          value: 0.001
+        defaultValue: 1.02
+        cacheReference: 1
+    - rid: 6750080311164665931
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665976
+        inputElementProvider_UGUI:
+          rid: 6750080311164665977
+    - rid: 6750080311164665932
+      type: {class: Setting_Beautify_Brightness, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: MIN_RANGE
+          value: 0
+        - key: MAX_RANGE
+          value: 2
+        - key: STEP_SIZE
+          value: 0.001
+        defaultValue: 1.05
+        cacheReference: 1
+    - rid: 6750080311164665933
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665978
+        inputElementProvider_UGUI:
+          rid: 6750080311164665979
+    - rid: 6750080311164665934
+      type: {class: Setting_Beautify_Bloom, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 1
+        cacheReference: 1
+    - rid: 6750080311164665935
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665980
+        inputElementProvider_UGUI:
+          rid: 6750080311164665981
+    - rid: 6750080311164665936
+      type: {class: Setting_Beautify_AnamorphicFlares, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 1
+        cacheReference: 1
+    - rid: 6750080311164665937
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665982
+        inputElementProvider_UGUI:
+          rid: 6750080311164665983
+    - rid: 6750080311164665938
+      type: {class: Setting_Beautify_SunFlares, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665939
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665984
+        inputElementProvider_UGUI:
+          rid: 6750080311164665985
+    - rid: 6750080311164665940
+      type: {class: Setting_Beautify_LensDirt, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665941
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665986
+        inputElementProvider_UGUI:
+          rid: 6750080311164665987
+    - rid: 6750080311164665942
+      type: {class: Setting_Beautify_ChromaticAberration, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665943
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665988
+        inputElementProvider_UGUI:
+          rid: 6750080311164665989
+    - rid: 6750080311164665944
+      type: {class: Setting_Beautify_DepthOfField, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665945
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665990
+        inputElementProvider_UGUI:
+          rid: 6750080311164665991
+    - rid: 6750080311164665946
+      type: {class: Setting_Beautify_EyeAdaptation, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665947
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665992
+        inputElementProvider_UGUI:
+          rid: 6750080311164665993
+    - rid: 6750080311164665948
+      type: {class: Setting_Beautify_Purkinje, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665949
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665994
+        inputElementProvider_UGUI:
+          rid: 6750080311164665995
+    - rid: 6750080311164665950
+      type: {class: Setting_Beautify_Vignetting, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665951
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665996
+        inputElementProvider_UGUI:
+          rid: 6750080311164665997
+    - rid: 6750080311164665952
+      type: {class: Setting_Beautify_NightVision, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665953
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164665998
+        inputElementProvider_UGUI:
+          rid: 6750080311164665999
+    - rid: 6750080311164665954
+      type: {class: Setting_Beautify_ThermalVision, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665955
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164666000
+        inputElementProvider_UGUI:
+          rid: 6750080311164666001
+    - rid: 6750080311164665956
+      type: {class: Setting_Beautify_Blur, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: True
+          value: True
+        - key: False
+          value: False
+        defaultValue: 0
+        cacheReference: 1
+    - rid: 6750080311164665957
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164666002
+        inputElementProvider_UGUI:
+          rid: 6750080311164666003
+    - rid: 6750080311164665958
+      type: {class: Setting_Beautify_BlurIntensity, ns: CitrioN.SettingsMenuCreator.Integrations, asm: Assembly-CSharp}
+      data:
+        options:
+        - key: MIN_RANGE
+          value: 0
+        - key: MAX_RANGE
+          value: 4
+        - key: STEP_SIZE
+          value: 0.01
+        defaultValue: 1
+        cacheReference: 1
+    - rid: 6750080311164665959
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: settings-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164666004
+        inputElementProvider_UGUI:
+          rid: 6750080311164666005
+    - rid: 6750080311164665960
+      type: {class: Setting_ResetToDefault, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665961
+      type: {class: InputElementProviderSettings, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data:
+        customLabel: 
+        parentIdentifier: buttons-parent
+        addSpacer: 1
+        spacerElementClass: setting-spacer
+        inputElementProvider_UIToolkit:
+          rid: 6750080311164666006
+        inputElementProvider_UGUI:
+          rid: 6750080311164666007
+    - rid: 6750080311164665962
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665963
+      type: {class: InputElementProvider_UGUI_FromName_Title, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665964
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665965
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665966
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665967
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665968
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665969
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665970
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665971
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665972
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665973
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665974
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665975
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665976
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665977
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665978
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665979
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665980
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665981
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665982
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665983
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665984
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665985
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665986
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665987
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665988
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665989
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665990
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665991
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665992
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665993
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665994
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665995
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665996
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665997
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665998
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164665999
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666000
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666001
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666002
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666003
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666004
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666005
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666006
+      type: {class: InputElementProvider_UIT_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 
+    - rid: 6750080311164666007
+      type: {class: InputElementProvider_UGUI_None, ns: CitrioN.SettingsMenuCreator, asm: CitrioN.SettingsMenuCreator}
+      data: 

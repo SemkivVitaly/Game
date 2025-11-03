@@ -1,0 +1,2 @@
+Шрифты для игры. Рекомендуется использовать шрифты, поддерживающие кириллицу.
+Пример: Google Fonts - https://fonts.google.com/?subset=cyrillic

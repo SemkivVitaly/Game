@@ -8,6 +8,13 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/_Project/Scenes/03_Gameplay.unity
+    guid: 7b3ff594e21d2c14191838079c21ab8f
+  - enabled: 1
+    path: Assets/_Project/Scenes/TestCharacter.unity
+    guid: 21b94bb07ca21ca47bc6d70d8296d61e
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.input.settings: {fileID: 11400000, guid: e2790016938e8124d9c129bdaeb97d70, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 8f2c0e85b0a3d4c4a9b1d2e3f4a5b6c7, type: 3}
   m_UseUCBPForAssetBundles: 0

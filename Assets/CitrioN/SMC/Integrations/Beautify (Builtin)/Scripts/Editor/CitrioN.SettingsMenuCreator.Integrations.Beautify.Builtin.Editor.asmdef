@@ -1,0 +1,27 @@
+{
+    "name": "CitrioN.SettingsMenuCreator.Integrations.Beautify.Builtin.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:9111a8b9994e2d2449c9aa17c5c840b1"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_EDITOR",
+        "CITRION_COMMON"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.citrion.common",
+            "expression": "1.1",
+            "define": "CITRION_COMMON"
+        }
+    ],
+    "noEngineReferences": false
+}

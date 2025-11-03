@@ -1,0 +1,4 @@
+repository "BumStorane/BumStorane@545861@cloud"
+  path "/"
+    br "/main"
+    co "/main"
